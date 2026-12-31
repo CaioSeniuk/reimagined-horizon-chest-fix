@@ -7,7 +7,7 @@ Você não precisa confiar em nós. Confira o script antes de executá-lo:
 1. **Baixe, leia e só então execute**, em vez de mandar direto para o Python:
 
    ```bash
-   curl -fsSLO https://raw.githubusercontent.com/CaioSeniuk/reimagined-horizon-chest-fix/main/fix_chests.py
+   curl -fsSLO https://raw.githubusercontent.com/CaioSeniuk/reimagined-horizon-chest-fix/v1.0.0/fix_chests.py
    less fix_chests.py
    python3 fix_chests.py
    ```

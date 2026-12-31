@@ -5,6 +5,8 @@
 > [!IMPORTANT]
 > **SOMENTE PARA O HORIZON.** Esta correção de pacote de textura é para o [Horizon](https://playhorizon.dev), a reimplementação do Minecraft: Java Edition em
 > Rust. **Não** é para o Minecraft original, Fabric, Forge, NeoForge ou Bedrock, e não foi testada neles.
+>
+> **Versão do jogo:** Minecraft **26.4.1**, no Horizon `nightly-2026-12-30-66610a2`.
 
 Corrige os baús quebrados do pacote de textura [Reimagined](https://modrinth.com/resourcepack/reimagined)
 no [Horizon](https://playhorizon.dev), a reimplementação do Minecraft: Java Edition em Rust.
@@ -42,7 +44,7 @@ Requisito: Python 3.10 ou mais novo.
 1. Gere o pacote corrigido na pasta atual:
 
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/CaioSeniuk/reimagined-horizon-chest-fix/main/fix_chests.py | python3 -
+   curl -fsSL https://raw.githubusercontent.com/CaioSeniuk/reimagined-horizon-chest-fix/v1.0.0/fix_chests.py | python3 -
    ```
 
 2. Adicione-o ao Horizon:
@@ -103,3 +105,8 @@ python3 -m unittest
 O Reimagined é de **Reijvi**. Baixe, avalie e apoie o pacote na
 [página oficial](https://modrinth.com/resourcepack/reimagined). Este projeto não tem ligação com o autor
 nem com o Horizon.
+
+## Licença
+
+O código deste repositório está sob a [licença MIT](LICENSE). Ela não cobre o jogo, os mods, os pacotes nem os shaders, que
+pertencem aos seus autores.

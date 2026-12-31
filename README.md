@@ -5,6 +5,8 @@
 > [!IMPORTANT]
 > **FOR HORIZON ONLY.** This resource pack fix is made for [Horizon](https://playhorizon.dev), the Rust reimplementation of Minecraft: Java
 > Edition. It is **not** meant for the original Minecraft, Fabric, Forge, NeoForge or Bedrock, and was not tested there.
+>
+> **Game version:** Minecraft **26.4.1**, on Horizon `nightly-2026-12-30-66610a2`.
 
 Fixes the broken chests of the [Reimagined](https://modrinth.com/resourcepack/reimagined) resource pack
 in [Horizon](https://playhorizon.dev), a Rust reimplementation of Minecraft: Java Edition.
@@ -42,7 +44,7 @@ Requirement: Python 3.10 or newer.
 1. Create the fixed pack in the current folder:
 
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/CaioSeniuk/reimagined-horizon-chest-fix/main/fix_chests.py | python3 -
+   curl -fsSL https://raw.githubusercontent.com/CaioSeniuk/reimagined-horizon-chest-fix/v1.0.0/fix_chests.py | python3 -
    ```
 
 2. Add it to Horizon:
@@ -103,3 +105,8 @@ python3 -m unittest
 Reimagined is made by **Reijvi**. Download, rate and support the pack on its
 [official page](https://modrinth.com/resourcepack/reimagined). This project is not affiliated with its author
 or with Horizon.
+
+## License
+
+Code in this repository is under the [MIT license](LICENSE). It does not cover the game, mods, packs or shaders, which
+belong to their authors.
