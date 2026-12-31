@@ -24,6 +24,13 @@ Both have to go together, because the textures were drawn for those models.
 the official file from its author's Modrinth page, checks its SHA-512 and changes it on your computer.
 Do not redistribute the generated file.
 
+## Is it safe?
+
+[![Verify](https://github.com/CaioSeniuk/reimagined-horizon-chest-fix/actions/workflows/verify.yml/badge.svg)](https://github.com/CaioSeniuk/reimagined-horizon-chest-fix/actions/workflows/verify.yml)
+
+Do not take our word for it. [SECURITY.md](SECURITY.md) shows how to read the script before running it and how to prove that
+the new pack only lost chest files.
+
 ## How to use it
 
 Requirement: Python 3.10 or newer.

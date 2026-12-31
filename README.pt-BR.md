@@ -24,6 +24,13 @@ Os dois precisam sair juntos, porque as texturas foram desenhadas para aqueles m
 o arquivo oficial da página do autor no Modrinth, confere o SHA-512 e faz a alteração no seu computador.
 Não redistribua o arquivo gerado.
 
+## É seguro?
+
+[![Verify](https://github.com/CaioSeniuk/reimagined-horizon-chest-fix/actions/workflows/verify.yml/badge.svg)](https://github.com/CaioSeniuk/reimagined-horizon-chest-fix/actions/workflows/verify.yml)
+
+Não acredite só na nossa palavra. O [SECURITY.pt-BR.md](SECURITY.pt-BR.md) mostra como ler o script antes de executá-lo e
+como provar que o novo pacote só perdeu os arquivos de baú.
+
 ## Como usar
 
 Requisito: Python 3.10 ou mais novo.

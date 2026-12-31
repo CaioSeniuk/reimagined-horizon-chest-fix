@@ -1,0 +1,24 @@
+name: Verify
+
+on:
+  push:
+  pull_request:
+  schedule:
+    # Weekly, so a mod or pack withdrawn by its official source is noticed.
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Tests
+        run: python3 -m unittest -v
+      - name: Build from the official download and list every difference
+        run: |
+          python3 fix_chests.py -o fixed.zip
+          python3 tests/compare_with_official.py fixed.zip
