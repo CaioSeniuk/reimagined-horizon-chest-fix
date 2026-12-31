@@ -2,6 +2,10 @@
 
 [English](README.md) | **Português (Brasil)**
 
+> [!IMPORTANT]
+> **SOMENTE PARA O HORIZON.** Esta correção de pacote de textura é para o [Horizon](https://playhorizon.dev), a reimplementação do Minecraft: Java Edition em
+> Rust. **Não** é para o Minecraft original, Fabric, Forge, NeoForge ou Bedrock, e não foi testada neles.
+
 Corrige os baús quebrados do pacote de textura [Reimagined](https://modrinth.com/resourcepack/reimagined)
 no [Horizon](https://playhorizon.dev), a reimplementação do Minecraft: Java Edition em Rust.
 

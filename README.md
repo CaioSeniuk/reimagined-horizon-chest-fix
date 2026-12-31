@@ -2,6 +2,10 @@
 
 **English** | [Português (Brasil)](README.pt-BR.md)
 
+> [!IMPORTANT]
+> **FOR HORIZON ONLY.** This resource pack fix is made for [Horizon](https://playhorizon.dev), the Rust reimplementation of Minecraft: Java
+> Edition. It is **not** meant for the original Minecraft, Fabric, Forge, NeoForge or Bedrock, and was not tested there.
+
 Fixes the broken chests of the [Reimagined](https://modrinth.com/resourcepack/reimagined) resource pack
 in [Horizon](https://playhorizon.dev), a Rust reimplementation of Minecraft: Java Edition.
 
